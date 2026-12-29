@@ -3,330 +3,125 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MC UNIVERSE - Murarichand College Sylhet</title>
+<title>MC UNIVERSE - ONLINE</title>
 <style>
-    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
-  body { background:#FFF8EE; padding-bottom:90px; }
-  .top {
-    background: linear-gradient(90deg,#FF5A1F,#FFB800);
-    padding: 18px 14px; text-align:center; color:#fff;
-  }
-  .top h1 { font-size:30px; }
-  .top p { font-size:12px; }
-  .hero { margin:12px; border-radius:20px; overflow:hidden; box-shadow:0 8px 20px #0002; background:#ddd; }
-  .hero img { width:100%; height:240px; object-fit:cover; display:block; }
-  .hero .cap { background:#1A1A1A; color:#fff; padding:12px; }
-  .hero .cap h2 { font-size:20px; }
-  .hero .cap p { font-size:12px; opacity:.8; }
-  .live { background:#fff; margin:0 12px; border-radius:16px; padding:14px; display:flex; justify-content:space-between; text-align:center; box-shadow:0 4px 12px #0001; }
-  .live b { font-size:18px; color:#FF5A1F; }
-  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; padding:12px; }
-  .card { background:#fff; border-radius:18px; padding:16px; box-shadow:0 4px 12px #0001; cursor:pointer; }
-  .card .ico { font-size:34px; }
-  .card h3 { font-size:16px; margin:6px 0 3px; }
-  .card p { font-size:12px; color:#777; }
-  .pill { display:inline-block; background:#FFE9D6; color:#D35400; padding:4px 10px; border-radius:20px; font-size:11px; font-weight:bold; margin-top:8px; }
-  .box { background:#fff; margin:12px; border-radius:18px; padding:16px; box-shadow:0 4px 12px #0001; }
-  .box h2 { font-size:18px; margin-bottom:8px; }
-  .box p { font-size:13px; line-height:20px; }
-  .gal { padding:0 12px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .gal figure { border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 4px 10px #0001; }
-  .gal img { width:100%; height:115px; object-fit:cover; display:block; }
-  .gal figcaption { padding:8px; font-size:12px; font-weight:bold; }
-  .sec { display:none; padding:14px; }
-  .sec.active { display:block; }
-  input, textarea, select {
-    width:100%; padding:12px; margin:8px 0;
-    border:1px solid #eee; border-radius:12px; background:#fff;
-  }
-  button {
-    background:#FF5A1F; color:#fff; border:0; padding:14px;
-    border-radius:13px; width:100%; font-weight:bold; font-size:15px; cursor:pointer;
-  }
-  nav {
-    position:fixed; bottom:0; left:0; right:0; background:#fff;
-    display:flex; justify-content:space-around; padding:10px 0;
-    border-top:1px solid #eee; z-index:99;
-  }
-  nav div { text-align:center; font-size:11px; cursor:pointer; }
-  nav div b { font-size:22px; display:block; }
-  .chat { background:#fff; border-radius:14px; padding:12px; height:260px; overflow:auto; }
-  .msg { background:#FFF0E6; padding:9px; border-radius:12px; margin:6px 0; font-size:14px; }
-  .row { display:flex; justify-content:space-between; padding:11px; border-bottom:1px solid #eee; background:#fff; }
-  .game {
-    background:linear-gradient(135deg,#1A1A2E,#16213E); color:#fff;
-    margin:12px; border-radius:18px; padding:16px;
-  }
-  .xpbar { background:#333; height:16px; border-radius:20px; overflow:hidden; }
-  .xpfill { background:linear-gradient(90deg,#FFD700,#FF5A1F); width:65%; height:100%; }
-  .potano {
-    background:linear-gradient(135deg,#FF6B9D,#FFA07A); color:#fff;
-    margin:12px; border-radius:18px; padding:16px; text-align:center;
-  }
-  .potanoMsg { background:#fff; color:#333; padding:14px; border-radius:12px; margin:12px 0; font-size:15px; font-weight:bold; }
-  .deyalPost { background:#fff; padding:12px; border-radius:14px; margin-bottom:10px; box-shadow:0 2px 8px #0001; }
-  .likeBtn { padding:6px; margin-top:8px; background:#FFE6E6; color:#E74C3C; }
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#FFF8EE;padding-bottom:90px}
+.top{background:linear-gradient(90deg,#FF5A1F,#FFB800);padding:18px 14px;text-align:center;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{background:#fff;border-radius:18px;padding:16px;cursor:pointer;box-shadow:0 4px 12px #0001}
+.card .ico{font-size:34px}.pill{display:inline-block;background:#FFE9D6;color:#D35400;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin-top:8px}
+.box{background:#fff;margin:12px;border-radius:18px;padding:16px}
+.sec{display:none;padding:14px}.sec.active{display:block}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border:1px solid #eee;border-radius:12px;background:#fff}
+button{background:#FF5A1F;color:#fff;border:0;padding:14px;border-radius:13px;width:100%;font-weight:bold;font-size:15px;cursor:pointer}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0;border-top:1px solid #eee;z-index:99}
+nav div{text-align:center;font-size:11px;cursor:pointer}nav div b{font-size:22px;display:block}
+.chat{background:#fff;border-radius:14px;padding:12px;height:260px;overflow:auto}
+.msg{background:#FFF0E6;padding:9px;border-radius:12px;margin:6px 0;font-size:14px}
+.row{display:flex;justify-content:space-between;padding:11px;border-bottom:1px solid #eee;background:#fff}
+.post{background:#fff;padding:12px;border-radius:14px;margin-bottom:10px}
+.online{color:#2ECC71;font-weight:bold}
 </style>
 </head>
 <body>
-
-<div class="top">
-  <h1>MC UNIVERSE</h1>
-  <p>Murarichand College • Sylhet • One Campus. Infinite Universe.</p>
-</div>
+<div class="top"><h1>MC UNIVERSE 🌐 ONLINE</h1><p>Murarichand College • Sylhet • <span class="online">● ONLINE</span></p><p id="onlineStatus">Connecting...</p></div>
 
 <div id="home" class="sec active">
-  <div class="hero">
-    <img src="main-gate.jpg" alt="MC College Main Gate">
-    <div class="cap">
-      <h2>Welcome to MC College! 🎓</h2>
-      <p>Main Gate • Est. 1892 • Sylhet</p>
-    </div>
-  </div>
-
-  <div class="live">
-    <div><b>🔴 2,847</b><br><small>Online Now</small></div>
-    <div><b>12,400+</b><br><small>Total Visit</small></div>
-    <div><b>156</b><br><small>Treasure Found</small></div>
-  </div>
-
-  <div class="grid">
-    <div class="card" onclick="show('capsule')">
-      <div class="ico">📦</div><h3>Time Capsule</h3><p>2030 te khulbe!</p><span class="pill">Chithi Rakho →</span>
-    </div>
-    <div class="card" onclick="show('pakhi')">
-      <div class="ico">🐦</div><h3>Pakhi Khoja</h3><p>Random Stranger Chat</p><span class="pill">Find Stranger →</span>
-    </div>
-    <div class="card" onclick="show('dominator')">
-      <div class="ico">👑</div><h3>Campus Dominator</h3><p>Point • Duel • Rank</p><span class="pill">Leaderboard →</span>
-    </div>
-    <div class="card" onclick="show('treasure')">
-      <div class="ico">🗺️</div><h3>Hidden Treasure</h3><p>Ajker Clue!</p><span class="pill">Khujo →</span>
-    </div>
-    <div class="card" onclick="show('deyal')">
-      <div class="ico">🧱</div><h3>Moner Deyal</h3><p>Moner Kotha Likho</p><span class="pill">Deyal Dekho →</span>
-    </div>
-    <div class="card" onclick="show('blood')">
-      <div class="ico">🩸</div><h3>Blood Donor</h3><p>Jaan Bachao</p><span class="pill">Donor Dekho →</span>
-    </div>
-    <div class="card" onclick="show('lost')">
-      <div class="ico">📚</div><h3>Lost & Found</h3><p>ID • Boi • Tuition</p><span class="pill">Post Dekho →</span>
-    </div>
-    <div class="card" onclick="show('radio')">
-      <div class="ico">🎤</div><h3>MC Radio 88.7</h3><p>Confession Radio</p><span class="pill">Shuno →</span>
-    </div>
-    <div class="card" onclick="show('alumni')">
-      <div class="ico">🎓</div><h3>Alumni Wall</h3><p>Senior der Golpo</p><span class="pill">Dekho →</span>
-    </div>
-  </div>
-
-  <div class="box">
-    <h2>ℹ️ About - MC UNIVERSE kita?</h2>
-    <p>
-      <b>MC UNIVERSE</b> oilo Murarichand College Sylhet or student okol or nijor duniya.<br><br>
-      Ekhane tumi:<br>
-      📦 2030 or lagi chithi rakhbay<br>
-      🐦 Anonymous chat korbay<br>
-      👑 Game kheliya King oibay<br>
-      🗺️ Protidin Treasure khujbay<br>
-      🧱 Moner Deyal e moner kotha likhbay<br>
-      🩸 Blood diya jaan bachabay<br><br>
-      Eita student okol diya, student okol or lagi banano!
-    </p>
-  </div>
-
-  <h3 style="padding:4px 12px 8px">📸 Life at MC College</h3>
-  <div class="gal">
-    <figure><img src="pic1.jpg"><figcaption>🌿 Pukur Par</figcaption></figure>
-    <figure><img src="pic4.jpg"><figcaption>🏫 Old Building</figcaption></figure>
-    <figure><img src="pic5.jpg"><figcaption>🏛️ Pukur + Building</figcaption></figure>
-    <figure><img src="pic6.jpg"><figcaption>🚶 Choto Gate</figcaption></figure>
-  </div>
-
-  <div class="game">
-    <h2>🎮 MC CAMPUS DOMINATOR</h2>
-    <div style="display:flex;justify-content:space-between;margin:10px 0">
-      <span>👤 Tumi - Level 3 Pro</span><span>⭐ 850 XP</span>
-    </div>
-    <div class="xpbar"><div class="xpfill"></div></div>
-    <p style="font-size:12px;margin:6px 0">65% - Next Level: Legend (1000 XP)</p>
-    <p style="font-size:12px">🪙 Coin: 120 | ❤️ HP: 100/100 | 🔥 Streak: 5 Din</p>
-  </div>
-
-  <div class="potano">
-    <h2>💌 Meye Potanur Msg Generator</h2>
-    <p style="font-size:12px">Khali moja korar lagi! Somman diya kotha koio!</p>
-    <p id="potanoMsg" class="potanoMsg">Button maro, msg aibo!</p>
-    <button onclick="newPotano()" style="background:#fff;color:#FF6B9D">🎲 Notun Msg Dao</button>
-    <p style="font-size:11px;margin-top:8px">⚠️ Kharap msg pathaio na. Moja + Somman = Best!</p>
-  </div>
-
-  <div class="box">
-    <h2>❓ FAQ - Prosno Koro</h2>
-    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Eita ki asol MC College or?</b><br>A: Oy! MC student okol or lagi fan-made site.</div>
-    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Amar nam keu dekhbo ni?</b><br>A: Na! Pakhi Khoja + Moner Deyal e tumi 100% Anonymous.</div>
-    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Point diya kita oibo?</b><br>A: Weekly Winner paibo Crown Badge + Canteen Coupon!</div>
-    <textarea placeholder="Tumar prosno ekhane Banglay likho..."></textarea>
-    <button onclick="alert('✅ Tumar prosno post hoise!')">Prosno Post Koro</button>
-  </div>
+<div style="background:#fff;margin:12px;border-radius:16px;padding:14px;text-align:center"><b>🔴 <span id="liveCount">1</span> Jon Online</b></div>
+<div class="grid">
+<div class="card" onclick="show('capsule')"><div class="ico">📦</div><h3>Time Capsule</h3><p>2030 te khulbe!</p><span class="pill">Chithi →</span></div>
+<div class="card" onclick="show('pakhi')"><div class="ico">🐦</div><h3>Pakhi Chat 🌐</h3><p>2 Phone Live!</p><span class="pill">Chat →</span></div>
+<div class="card" onclick="show('dominator')"><div class="ico">👑</div><h3>Game Zone 🌐</h3><p>LUDU • GAFLA • GOLPO</p><span class="pill">Khelo →</span></div>
+<div class="card" onclick="show('treasure')"><div class="ico">🗺️</div><h3>Treasure 🌐</h3><p>Live Battle!</p><span class="pill">Battle →</span></div>
+<div class="card" onclick="show('deyal')"><div class="ico">🧱</div><h3>Moner Deyal 🌐</h3><p>Live!</p><span class="pill">Deyal →</span></div>
+<div class="card" onclick="show('blood')"><div class="ico">🩸</div><h3>Blood 🌐</h3><p>Live Donor</p><span class="pill">Donor →</span></div>
+<div class="card" onclick="show('radio')"><div class="ico">🎤</div><h3>Radio 88.7 🌐</h3><p>Funny FM</p><span class="pill">Shuno →</span></div>
+<div class="card" onclick="show('dream')"><div class="ico">✨</div><h3>Dream Wall 🌐</h3><p>Sopno Live</p><span class="pill">Dream →</span></div>
+</div>
+<div class="box"><h2>ℹ️ About</h2><p>MC UNIVERSE ekhon <b>100% ONLINE!</b> Tumi ek phone o ja korbay, friend or phone o dekhbo!</p></div>
+<div style="background:linear-gradient(135deg,#FF6B9D,#FFA07A);color:#fff;margin:12px;border-radius:18px;padding:16px;text-align:center"><h2>💌 Meye Potanur Msg</h2><p id="potanoMsg" style="background:#fff;color:#333;padding:14px;border-radius:12px;margin:12px 0;font-weight:bold">Button maro!</p><button onclick="newPotano()" style="background:#fff;color:#FF6B9D">🎲 Notun Msg</button></div>
 </div>
 
-<div id="capsule" class="sec">
-  <h2>📦 Time Capsule - 2030</h2>
-  <p>Banglay chithi likho, 2030 te khulbe!</p>
-  <textarea rows="5" placeholder="2030 er ami ke... Amar sopno..."></textarea>
-  <input placeholder="Tumar Nickname (Secret thakbe)">
-  <button onclick="alert('✅ Capsule e rakha hoise! 2030 te khulbe!')">🔒 Capsule e Rakho</button>
+<div id="pakhi" class="sec"><h2>🐦 Pakhi Chat - 2 Phone Live!</h2><input id="chatRoom" placeholder="Room Code - 2 jon ekoi Code deo! Ex: MC123"><button onclick="chatJoin()" style="background:#8E44AD">🚪 Room e Duko</button><div class="chat" id="chatBox" style="margin-top:10px"><div class="msg">Room e duko!</div></div><input id="chatInput" placeholder="Kotha likho..."><button style="background:#2ECC71" onclick="sendChat()">Send 💬</button></div>
+
+<div id="dominator" class="sec"><h2>👑 Game Zone - ONLINE</h2><div class="row"><span>Tumi</span><b><span id="myXP">0</span> XP</b></div><br>
+<div style="display:flex;gap:8px"><button onclick="showGame('ludo')" style="background:#E74C3C">🎲 LUDU</button><button onclick="showGame('gafla')" style="background:#8E44AD">🃏 GAFLA</button><button onclick="showGame('golpo')" style="background:#2ECC71">📖 GOLPO</button></div>
+<div id="game-ludo" style="background:#fff;padding:16px;border-radius:14px;margin-top:12px;text-align:center"><h3>🎲 LUDU - 2 Phone Live!</h3><input id="roomCode" placeholder="Room Code - Ex: MC123"><button onclick="createRoom()" style="background:#E74C3C">🏠 Room Banao</button><br><br><button onclick="joinRoom()" style="background:#3498DB">🚪 Join Koro</button><p id="roomMsg"></p><div style="display:flex;justify-content:space-around;margin:12px 0"><div style="background:#FFE6E6;padding:10px;border-radius:12px"><b>🔴 Tumi</b><br><span id="ludoP1">0</span>/30</div><div style="background:#E6F0FF;padding:10px;border-radius:12px"><b>🔵 Friend</b><br><span id="ludoP2">0</span>/30</div></div><div id="ludoDice" style="font-size:50px">🎲</div><button onclick="ludoChal()" style="background:#E74C3C">🎲 CHAL MARO!</button><p id="ludoMsg"></p></div>
+<div id="game-gafla" style="display:none;background:#fff;padding:16px;border-radius:14px;margin-top:12px;text-align:center"><h3>🃏 GAFLA - 2 Phone Live!</h3><input id="gaflaRoom" placeholder="Room Code"><button onclick="gaflaJoin()" style="background:#8E44AD">🚪 Room e Duko</button><div style="display:flex;justify-content:space-around;margin:12px 0;font-size:40px"><div>🔴<br><span id="gaflaP1">🃏</span></div><div>🔵<br><span id="gaflaP2">🃏</span></div></div><p id="gaflaMsg">Room e duko!</p><button onclick="gaflaKhelo()" style="background:#8E44AD">🃏 CARD TULO!</button></div>
+<div id="game-golpo" style="display:none;background:#fff;padding:16px;border-radius:14px;margin-top:12px"><h3>📖 Golpo - Online</h3><input id="golpoTitle" placeholder="Golpo or Nam"><textarea id="golpoText" rows="4" placeholder="Golpo likho..."></textarea><p>Word: <b><span id="golpoCount">0</span></b> | XP: <b><span id="golpoXP">0</span></b></p><button onclick="golpoPost()" style="background:#2ECC71">📖 Post Koro - Live!</button><div id="golpoList" style="margin-top:12px"></div></div>
 </div>
 
-<div id="pakhi" class="sec">
-  <h2>🐦 Pakhi Khoja</h2>
-  <div class="chat" id="chatBox"><div class="msg"><b>System:</b> Find a Stranger maro!</div></div>
-  <input id="chatInput" placeholder="Kotha likho...">
-  <button style="background:#2ECC71" onclick="sendChat()">Send 💬</button><br><br>
-  <button style="background:#8E44AD" onclick="nextPakhi()">⏭️ Next Person</button>
-</div>
+<div id="treasure" class="sec"><h2>🗺️ Treasure Royale - LIVE</h2><p>Entry: <span id="treEntry">0</span> Jon</p><button onclick="treJoin()" style="background:#E74C3C">⚔️ ENTRY LO</button><div style="background:#E8F5E9;padding:12px;border-radius:14px;margin-top:12px;text-align:center"><h3>🗺️ MC CAMPUS</h3><div style="font-size:28px;background:#fff;border-radius:12px;padding:10px">🏫 🏫 🌿 🌿 🏫<br>🌿 🧑 PUKUR 🏫<br>🏫 🌿 🌿 📚<br>🚶 CANTEN 🗺️ 🏫</div><p id="trePos" style="font-weight:bold;margin:8px 0">Tumi: Main Gate</p><div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px"><button onclick="treMove('Pukur Par')" style="background:#3498DB">🌿 Pukur</button><button onclick="treMove('Library')" style="background:#3498DB">📚 Library</button><button onclick="treMove('Canteen')" style="background:#3498DB">☕ Canteen</button><button onclick="treMove('Old Building')" style="background:#3498DB">🏫 Old</button><button onclick="treMove('Main Gate')" style="background:#3498DB">🚶 Gate</button><button onclick="treFight()" style="background:#E74C3C">⚔️ MARO!</button></div><p id="treMsg"></p><p>❤️ HP: <span id="treHP">100</span></p></div><div style="background:#1A1A2E;color:#fff;padding:14px;border-radius:14px;margin-top:12px"><h3>🔐 Admin Panel</h3><input id="adminPass" type="password" placeholder="Password - MC2026"><select id="adminPlace"><option>Library</option><option>Pukur Par</option><option>Canteen</option><option>Old Building</option><option>Main Gate</option></select><button onclick="adminSet()" style="background:#FFD700;color:#000">🔐 Treasure Lukao</button></div></div>
 
-<div id="dominator" class="sec">
-  <h2>👑 Campus Dominator - Game</h2>
-  <div class="row"><span>🥇 Campus King</span><b>2450 XP</b></div>
-  <div class="row"><span>🥈 Campus Legend</span><b>2100 XP</b></div>
-  <div class="row"><span>🥉 Campus Master</span><b>1850 XP</b></div>
-  <div class="row"><span>4. Tumi</span><b><span id="myXP">0</span> XP</b></div><br>
-  <button onclick="addXP(10)">🧩 Dhadha +10 XP</button><br><br>
-  <button style="background:#8E44AD" onclick="addXP(20)">😂 Meme Battle +20 XP</button><br><br>
-  <button style="background:#3498DB" onclick="addXP(15)">⚔️ Duel +15 XP</button><br><br>
-  <button style="background:#2ECC71" onclick="addXP(30)">❤️ Valo Kaj +30 XP</button>
-  <p style="margin-top:10px">Level: <b id="myLevel">Level 1 - Newbie</b></p>
-</div>
+<div id="deyal" class="sec"><h2>🧱 Moner Deyal - LIVE</h2><textarea id="deyalText" rows="3" placeholder="Moner kotha likho..."></textarea><select id="deyalMood"><option>😊 Khushi</option><option>😢 Mon Kharap</option><option>😍 Crush</option><option>😂 Moja</option><option>🤲 Dua Chai</option><option>🤔 Confession</option></select><button onclick="postDeyal()">🧱 Deyal e Lagao - Live!</button><div id="deyalList" style="margin-top:12px"></div></div>
 
-<div id="treasure" class="sec">
-  <h2>🗺️ Hidden Treasure</h2>
-  <div style="background:#fff;padding:14px;border-radius:14px">🔐 <b>Clue:</b> MC College er emon jayga, jekhane boi er sathe kate onekta somoy.</div>
-  <select id="treAns">
-    <option value="">Uttor Bacho...</option>
-    <option>Library</option><option>Canteen</option><option>Main Gate</option><option>Pukur Par</option>
-  </select>
-  <button onclick="checkTreasure()">🔓 Unlock Koro</button>
-  <p id="treMsg"></p>
-  <img src="pic2.jpg" style="width:100%;border-radius:14px;margin-top:10px">
-</div>
+<div id="blood" class="sec"><h2>🩸 Blood - LIVE</h2><input id="bloodNeedName" placeholder="Rugir Nam / Hospital"><input id="bloodNeedGroup" placeholder="Group - O+"><input id="bloodNeedNum" placeholder="Number"><button onclick="bloodNeed()" style="background:#E74C3C">🆘 Blood Lage - Live Post</button><h3 style="margin:12px 0">❤️ Donor List - Live</h3><div id="donorList"></div><h3 style="margin:12px 0">❤️ Ami Donor</h3><input id="donorName" placeholder="Nam"><input id="donorGroup" placeholder="Group"><input id="donorNum" placeholder="Number"><button onclick="donorAdd()" style="background:#2ECC71">Donor Add Koro</button></div>
 
-<div id="deyal" class="sec">
-  <h2>🧱 Moner Deyal</h2>
-  <p style="font-size:13px;color:#666">Tumar moner kotha ekhane likho. Sobai dekhbo, kintu ke likse keu janbo na!</p>
-  <textarea id="deyalText" rows="3" placeholder="Moner kotha Banglay likho..."></textarea>
-  <select id="deyalMood">
-    <option>😊 Khushi</option><option>😢 Mon Kharap</option><option>😍 Crush</option><option>😡 Rag</option><option>😴 Tension</option><option>🤲 Dua Chai</option>
-  </select>
-  <button onclick="postDeyal()">🧱 Deyal e Lagao</button>
-  <h3 style="margin:16px 0 8px">📜 Sobar Moner Kotha:</h3>
-  <div id="deyalList">
-    <div class="deyalPost"><b>😍 Crush • Anonymous</b><br><p style="margin:6px 0">Library te ekjon ke protidin dekhi, kotha koite sahos hoy na...</p><small>❤️ <span>24</span> • 💬 5 • 2 ghonta age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
-    <div class="deyalPost"><b>😢 Mon Kharap • Anonymous</b><br><p style="margin:6px 0">Exam er tension e ghum aito na. Keu ki amar moto aso?</p><small>❤️ <span>38</span> • 💬 12 • 5 ghonta age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
-    <div class="deyalPost"><b>🤲 Dua Chai • Anonymous</b><br><p style="margin:6px 0">Amar Ammur osukh, sobai dua korio please.</p><small>❤️ <span>156</span> • 💬 30 • 1 din age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
-  </div>
-</div>
+<div id="capsule" class="sec"><h2>📦 Capsule - 2030</h2><textarea rows="4" id="capText" placeholder="2030 er ami..."></textarea><button onclick="capsulePost()">🔒 Capsule e Rakho</button><div id="capsuleList" style="margin-top:10px"></div></div>
 
-<div id="blood" class="sec">
-  <h2>🩸 Blood Donor</h2>
-  <div style="background:#FFE6E6;padding:12px;border-radius:12px"><b>🆘 Urgent: O+ Blood Lage!</b><br><small>Osmani Hospital • MC Student</small></div>
-  <br><input placeholder="Blood Group - A+ / B+ / O+">
-  <button style="background:#E74C3C" onclick="alert('Donor hisebe save hoise!')">❤️ Ami Donor</button>
-</div>
+<div id="radio" class="sec"><h2>🎤 Radio 88.7 - Funny FM LIVE</h2><div style="background:#2C3E50;color:#fff;padding:16px;border-radius:14px;text-align:center"><p>🔴 LIVE</p><h3 id="radioNow">Canteen er Cha Kahini</h3><p id="radioStory">Ekdin Canteen o...</p><button onclick="nextStory()" style="background:#E74C3C;margin-top:10px">⏭️ Porer Golpo</button></div><textarea id="radioInput" placeholder="Tumar funny golpo / moner kotha..."></textarea><button onclick="radioPost()" style="background:#8E44AD">📻 Radio te Pathao - Live!</button><div id="radioList" style="margin-top:12px"></div></div>
 
-<div id="lost" class="sec">
-  <h2>📚 Lost & Found</h2>
-  <div style="background:#fff;padding:12px;border-radius:12px">🔍 <b>Harano:</b> Amar ID Card harai gese Main Gate e.</div>
-  <br><textarea placeholder="Tumar post likho..."></textarea>
-  <button>Post Dao</button>
-</div>
+<div id="dream" class="sec"><h2>✨ Dream Wall - LIVE</h2><input id="dreamName" placeholder="Sopno - Ex: Doctor Oimu"><textarea id="dreamText" placeholder="Sopno likho..."></textarea><button onclick="dreamPost()" style="background:#8E44AD">✨ Dream Share - Live!</button><div id="dreamList" style="margin-top:12px"></div></div>
 
-<div id="radio" class="sec">
-  <h2>🎤 MC Radio 88.7 FM</h2>
-  <div style="background:#2C3E50;color:#fff;padding:16px;border-radius:14px;text-align:center"><p>🔴 LIVE</p><h3>Ajker Confession</h3><p style="font-size:13px;margin-top:6px">"Library te ekjon ke dekhe din valo hoye jay..." - Anonymous</p></div>
-  <br><textarea placeholder="Tumar Secret Confession..."></textarea>
-  <button style="background:#8E44AD">📻 Radio te Pathao</button>
-</div>
+<nav><div onclick="show('home')"><b>🏠</b>Home</div><div onclick="show('pakhi')"><b>🐦</b>Chat</div><div onclick="show('dominator')"><b>👑</b>Game</div><div onclick="show('treasure')"><b>🗺️</b>Treasure</div><div onclick="show('deyal')"><b>🧱</b>Deyal</div></nav>
 
-<div id="alumni" class="sec">
-  <h2>🎓 Alumni Wall</h2>
-  <div style="background:#fff;padding:12px;border-radius:12px">👨‍⚕️ <b>Dr. Rahim (2015)</b><br><small>MC theke ekhon Osmani te Doctor.</small></div><br>
-  <div style="background:#fff;padding:12px;border-radius:12px">👩‍💻 <b>Fatema (2018)</b><br><small>MC theke ekhon Software Engineer.</small></div>
-</div>
-
-<nav>
-  <div onclick="show('home')"><b>🏠</b>Home</div>
-  <div onclick="show('capsule')"><b>📦</b>Capsule</div>
-  <div onclick="show('pakhi')"><b>🐦</b>Pakhi</div>
-  <div onclick="show('dominator')"><b>👑</b>Rank</div>
-  <div onclick="show('deyal')"><b>🧱</b>Deyal</div>
-</nav>
-
+<script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-database-compat.js"></script>
 <script>
-let xp = 0;
-function show(id){
-  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  window.scrollTo(0,0);
-}
-let birds = ['🟢 Green Parrot','🟡 Yellow Bulbul','🔵 Blue Pakhi'];
-let cur = birds[0];
-function nextPakhi(){
-  cur = birds[Math.floor(Math.random()*birds.length)];
-  document.getElementById('chatBox').innerHTML += '<div class="msg"><b>System:</b> Notun Pakhi - '+cur+'</div>';
-}
-function sendChat(){
-  let v = document.getElementById('chatInput').value;
-  if(!v) return;
-  document.getElementById('chatBox').innerHTML += '<div class="msg"><b>Tumi:</b> '+v+'</div>';
-  document.getElementById('chatInput').value='';
-  setTimeout(()=>{
-    document.getElementById('chatBox').innerHTML += '<div class="msg"><b>'+cur+':</b> Haha! Valo koiso! Kun department? 😄</div>';
-  },800);
-}
-function addXP(n){
-  xp += n;
-  document.getElementById('myXP').innerText = xp;
-  document.getElementById('myLevel').innerText =
-    xp<100 ? 'Level 1 - Newbie' :
-    xp<500 ? 'Level 2 - Regular' :
-    xp<1000 ? 'Level 3 - Pro' :
-    xp<2000 ? 'Level 4 - Legend' : 'Level 5 - Campus King 👑';
-  alert('+'+n+' XP!');
-}
-function checkTreasure(){
-  let a = document.getElementById('treAns').value;
-  document.getElementById('treMsg').innerHTML = a==='Library' ? '🎉 TREASURE UNLOCKED! +10 XP!' : '❌ Vul hoise! Abar try koro!';
-  if(a==='Library') addXP(10);
-}
-let msgs = [
-  "Tumi ki MC Library? Karon tumare dekhle amar mon porte bose! 📚😄",
-  "Tumi ki Canteen er cha? Karon tumare chara amar din chole na! ☕",
-  "Tumi ki Attendance? Karon tumare chara amar 75% hoy na! 😂",
-  "Tumi ki Exam er Question? Karon tumare bujhte amar rat jage! 😅",
-  "MC College er sobche sundor jayga - tumi jekhane darai thako! 🌸",
-  "Tumi ki WiFi? Karon tumar loge connect hoite mon chay! 📶😄"
-];
-function newPotano(){
-  document.getElementById('potanoMsg').innerText = msgs[Math.floor(Math.random()*msgs.length)];
-}
-function postDeyal(){
-  let t = document.getElementById('deyalText').value;
-  let m = document.getElementById('deyalMood').value;
-  if(!t){ alert('Age moner kotha likho!'); return; }
-  let div = document.createElement('div');
-  div.className = 'deyalPost';
-  div.innerHTML = "<b>"+m+" • Tumi (Anonymous)</b><br><p style='margin:6px 0'>"+t+"</p><small>❤️ <span>0</span> • Ekhon e</small><br><button class='likeBtn' onclick='likeDeyal(this)'>❤️ Valo Lagse</button>";
-  document.getElementById('deyalList').prepend(div);
-  document.getElementById('deyalText').value = '';
-  alert('✅ Tumar kotha Deyal e lagano hoise! Sobai dekhbo!');
-}
-function likeDeyal(btn){
-  let span = btn.parentElement.querySelector('span');
-  span.innerText = parseInt(span.innerText) + 1;
-  btn.innerText = '❤️ Valo Lagse ✅';
-}
+const firebaseConfig = {
+  apiKey: "AIzaSyAucMkfcfU48b2_kczkHF9wyqxTZUwAJYY",
+  authDomain: "mc-universe-dcb9b.firebaseapp.com",
+  databaseURL: "https://mc-universe-dcb9b-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "mc-universe-dcb9b",
+  storageBucket: "mc-universe-dcb9b.firebasestorage.app",
+  messagingSenderId: "656837789340",
+  appId: "1:656837789340:web:b06a239919000054018f59"
+};
+firebase.initializeApp(firebaseConfig);
+let db = firebase.database();
+document.getElementById('onlineStatus').innerText = "✅ Connected to Firebase - ONLINE!";
+let xp=0;
+function show(id){ document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); }
+function addXP(n){ xp+=n; document.getElementById('myXP').innerText=xp; }
+db.ref('online').on('value', s=>{ document.getElementById('liveCount').innerText = s.val()||1; });
+let chatRoomId="MC123";
+function chatJoin(){ chatRoomId=document.getElementById('chatRoom').value||"MC123"; document.getElementById('chatBox').innerHTML=""; db.ref('chat/'+chatRoomId).off(); db.ref('chat/'+chatRoomId).on('child_added', snap=>{ let d=snap.val(); document.getElementById('chatBox').innerHTML+='<div class="msg"><b>'+d.who+':</b> '+d.msg+'</div>'; }); alert('✅ Room '+chatRoomId+' e duksos!'); }
+function sendChat(){ let v=document.getElementById('chatInput').value; if(!v) return; db.ref('chat/'+chatRoomId).push({who:"Friend", msg:v}); document.getElementById('chatInput').value=''; }
+let myRoom="", iam="";
+function createRoom(){ myRoom=document.getElementById('roomCode').value||"MC123"; iam="p1"; db.ref('ludo/'+myRoom).set({p1:0,p2:0}); document.getElementById('roomMsg').innerText="✅ Room: "+myRoom; listenLudo(); }
+function joinRoom(){ myRoom=document.getElementById('roomCode').value; iam="p2"; document.getElementById('roomMsg').innerText="✅ Join Hoise!"; listenLudo(); }
+function listenLudo(){ db.ref('ludo/'+myRoom).on('value', snap=>{ let d=snap.val(); if(!d) return; document.getElementById('ludoP1').innerText=d.p1; document.getElementById('ludoP2').innerText=d.p2; if(d.p1>=30) document.getElementById('ludoMsg').innerText=iam==="p1"?"🎉 TUMI JITSO! +50 XP":"😢 Friend Jitse!"; if(d.p2>=30) document.getElementById('ludoMsg').innerText=iam==="p2"?"🎉 TUMI JITSO! +50 XP":"😢 Friend Jitse!"; }); }
+function ludoChal(){ if(!myRoom) return alert('Age Room Banao!'); let d=Math.floor(Math.random()*6)+1; document.getElementById('ludoDice').innerText=["⚀","⚁","⚂","⚃","⚄","⚅"][d-1]; db.ref('ludo/'+myRoom).once('value').then(s=>{ let c=s.val()||{p1:0,p2:0}; if(iam==="p1") db.ref('ludo/'+myRoom).update({p1:c.p1+d}); else db.ref('ludo/'+myRoom).update({p2:c.p2+d}); }); }
+let gaflaRoom="MC123";
+function gaflaJoin(){ gaflaRoom=document.getElementById('gaflaRoom').value||"MC123"; db.ref('gafla/'+gaflaRoom).on('value', s=>{ let d=s.val(); if(!d) return; document.getElementById('gaflaP1').innerText=d.c1||"🃏"; document.getElementById('gaflaP2').innerText=d.c2||"🃏"; document.getElementById('gaflaMsg').innerText=d.msg||""; }); alert('✅ Gafla Room: '+gaflaRoom); }
+function gaflaKhelo(){ let cards=["🂡","🂢","🂣","🂤","🂥","🂦","🂧","🂨","🂩","🂪","🂫","🂭","🂮"]; let c=Math.floor(Math.random()*13); db.ref('gafla/'+gaflaRoom).update({c1:cards[c], msg:"Card tulso!"}); }
+document.getElementById('golpoText').addEventListener('input', function(){ let w=this.value.trim().split(/\s+/).filter(x=>x.length>0).length; if(this.value.trim()==="") w=0; document.getElementById('golpoCount').innerText=w; document.getElementById('golpoXP').innerText=w; });
+function golpoPost(){ let t=document.getElementById('golpoTitle').value, txt=document.getElementById('golpoText').value; let w=txt.trim().split(/\s+/).filter(x=>x.length>0).length; if(w<10) return alert('10 word lagbo!'); db.ref('golpo').push({title:t, text:txt, words:w}); addXP(w); document.getElementById('golpoText').value=""; alert('✅ Live Post! +'+w+' XP!'); }
+db.ref('golpo').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>📖 "+d.title+"</b><br><small>"+d.words+" Word</small><p>"+d.text.substring(0,120)+"...</p>"; document.getElementById('golpoList').prepend(div); });
+let treasurePlace="Library";
+db.ref('treasure/place').on('value', s=>{ if(s.val()) treasurePlace=s.val(); });
+db.ref('treasure/entry').on('value', s=>{ document.getElementById('treEntry').innerText=s.val()||0; });
+function treJoin(){ db.ref('treasure/entry').transaction(c=>(c||0)+1); alert('✅ Battle Entry!'); }
+function treMove(place){ document.getElementById('trePos').innerText="Tumi: "+place; if(place===treasurePlace){ document.getElementById('treMsg').innerText="🎉 TREASURE PAISO! +500 XP!"; addXP(500); } else document.getElementById('treMsg').innerText="🔍 "+place+" o nai!"; }
+let treHP=100;
+function treFight(){ let w=Math.random()>0.5; if(w) document.getElementById('treMsg').innerText="⚔️ Jitso!"; else { treHP-=10; document.getElementById('treHP').innerText=treHP; document.getElementById('treMsg').innerText="💥 Mar khaiso! HP -10"; } }
+function adminSet(){ if(document.getElementById('adminPass').value!=="MC2026") return alert('Vul Password!'); let p=document.getElementById('adminPlace').value; db.ref('treasure/place').set(p); alert('✅ Treasure Lukano: '+p); }
+function postDeyal(){ let t=document.getElementById('deyalText').value, m=document.getElementById('deyalMood').value; if(!t) return alert('Likho!'); db.ref('deyal').push({mood:m, text:t}); document.getElementById('deyalText').value=''; }
+db.ref('deyal').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>"+d.mood+" • Anonymous</b><br><p>"+d.text+"</p>"; document.getElementById('deyalList').prepend(div); });
+function bloodNeed(){ let n=document.getElementById('bloodNeedName').value, g=document.getElementById('bloodNeedGroup').value, num=document.getElementById('bloodNeedNum').value; if(!n||!g||!num) return alert('Sobta likho!'); db.ref('blood').push({type:"need", name:n, group:g, num:num}); alert('✅ Live Post!'); }
+function donorAdd(){ let n=document.getElementById('donorName').value, g=document.getElementById('donorGroup').value, num=document.getElementById('donorNum').value; if(!n||!g||!num) return alert('Sobta likho!'); db.ref('blood').push({type:"donor", name:n, group:g, num:num}); alert('✅ Donor Live!'); }
+db.ref('blood').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML = d.type==="need" ? "<b>🆘 Urgent: "+d.group+" - "+d.name+"</b><br>📞 "+d.num+"<br><a href='tel:"+d.num+"'><button style='background:#E74C3C;margin-top:8px'>📞 Call</button></a>" : "<b>🩸 "+d.group+" • "+d.name+"</b><br>📞 "+d.num+"<br><a href='tel:"+d.num+"'><button style='background:#2ECC71;margin-top:8px'>📞 Call</button></a>"; document.getElementById('donorList').prepend(div); });
+function capsulePost(){ let t=document.getElementById('capText').value; if(!t) return alert('Likho!'); db.ref('capsule').push({text:t}); alert('✅ Capsule Live!'); }
+let stories=[{t:"Canteen er Cha Kahini",s:"Ekdin Canteen o cha khaite giya dekhlam, cha er cup o amar cheye beshi gorom!"},{t:"Sir er Prosno",s:"Sir e koila 'Kita sikhlay?' Ami koilam 'Sir, ami to aisi e matro!'"}]; let si=0;
+function nextStory(){ si=(si+1)%stories.length; document.getElementById('radioNow').innerText=stories[si].t; document.getElementById('radioStory').innerText=stories[si].s; }
+function radioPost(){ let v=document.getElementById('radioInput').value; if(!v) return alert('Likho!'); db.ref('radio').push({text:v}); document.getElementById('radioInput').value=''; }
+db.ref('radio').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>🎙️ Anonymous</b><br><p>"+d.text+"</p>"; document.getElementById('radioList').prepend(div); });
+function dreamPost(){ let t=document.getElementById('dreamName').value, d=document.getElementById('dreamText').value; if(!t||!d) return alert('Likho!'); db.ref('dream').push({title:t, text:d}); }
+db.ref('dream').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>✨ "+d.title+"</b><br><p>"+d.text+"</p>"; document.getElementById('dreamList').prepend(div); });
+function showGame(g){ document.getElementById('game-ludo').style.display=g==='ludo'?'block':'none'; document.getElementById('game-gafla').style.display=g==='gafla'?'block':'none'; document.getElementById('game-golpo').style.display=g==='golpo'?'block':'none'; }
+let msgs=["Tumi ki MC Library? Karon tumare dekhle amar mon porte bose! 📚😄","Tumi ki Canteen er cha? Karon tumare chara amar din chole na! ☕","Tumi ki Attendance? Karon tumare chara amar 75% hoy na! 😂","Tumi ki Exam er Question? Karon tumare bujhte amar rat jage! 😅","MC College er sobche sundor jayga - tumi jekhane darai thako! 🌸"];
+function newPotano(){ document.getElementById('potanoMsg').innerText=msgs[Math.floor(Math.random()*msgs.length)]; }
 </script>
 </body>
 </html>
