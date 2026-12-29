@@ -30,6 +30,8 @@ nav div{text-align:center;font-size:11px;cursor:pointer}nav div b{font-size:22px
 .fateResult{background:#fff;border:2px dashed #FF5A1F;padding:14px;border-radius:16px;margin-top:12px;display:none}
 .liveBox{background:#1A1A2E;color:#fff;padding:12px;border-radius:14px;margin-bottom:10px;text-align:center}
 .timer{font-size:22px;color:#FFD700;font-weight:bold}
+.replyTop{background:#fff;border:3px solid #FF5A1F;padding:14px;border-radius:16px;margin:10px 0;display:none;text-align:left}
+.replyTop b{color:#FF5A1F}
 </style>
 </head>
 <body>
@@ -57,19 +59,17 @@ nav div{text-align:center;font-size:11px;cursor:pointer}nav div b{font-size:22px
 <div id="game-golpo" style="display:none;background:#fff;padding:16px;border-radius:14px;margin-top:12px"><h3>📖 Golpo - Online</h3><input id="golpoTitle" placeholder="Golpo or Nam"><textarea id="golpoText" rows="4" placeholder="Golpo likho..."></textarea><p>Word: <b><span id="golpoCount">0</span></b> | XP: <b><span id="golpoXP">0</span></b></p><button onclick="golpoPost()" style="background:#2ECC71">📖 Post Koro - Live!</button><div id="golpoList" style="margin-top:12px"></div></div>
 </div>
 
-<!-- ===== RANDOM FATE ONLINE ===== -->
 <div id="fate" class="sec">
-<h2>🎡 Random Fate - ONLINE</h2>
+<h2>🎡 Random Fate - AUTO LIVE</h2>
 <p>সবাই নিজের নাম দেবে। Wheel ঘুরবে, যার নাম উঠবে তার জন্য মজার একটি কাল্পনিক উপাধি আসবে।</p>
-<div class="liveBox"><div>🔴 LIVE • <span id="fateLiveCount">1</span> Jon Dekhtase</div><div>Porer Entry: <span class="timer" id="fateTimer">60</span> sec</div><div id="fateEntryStatus" style="font-size:13px;margin-top:4px">Entry Khula Ase - Nam Lekho!</div></div>
-<div id="fateJoinBox"><input id="fateNameInput" placeholder="Tomar Nam Lekho - Ex: Fahim Ahmed"><button id="fateJoinBtn" onclick="fateJoin()" style="background:#2ECC71">➕ ENTRY LO - Wheel o Duko</button><p style="font-size:12px">Tumi: <b id="myFateName">Join Korso Na - Khali Dekhtaso 👀</b> | Spin Baki: <b id="spinLeft">0/5</b></p></div>
-<div class="wheelWrap"><div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:32px;z-index:2">⬇️</div><div id="wheel"><div id="wheelCenter">SPIN<br>🎡</div></div></div>
+<div class="liveBox"><div>🔴 LIVE • <span id="fateLiveCount">1</span> Jon Dekhtase</div><div>Porer Auto Wheel: <span class="timer" id="fateTimer">60</span> sec</div><div id="fateEntryStatus" style="font-size:13px;margin-top:4px">Wheel Nije Nije Ghurbo - Chap Diya Lagto Nay!</div></div>
+<div id="fateJoinBox"><input id="fateNameInput" placeholder="Tomar Nam Lekho - Ex: Fahim Ahmed"><button id="fateJoinBtn" onclick="fateJoin()" style="background:#2ECC71">➕ ENTRY LO - Wheel o Nam Duko</button><p style="font-size:12px">Tumi: <b id="myFateName">Join Korso Na - Khali Live Dekhtaso 👀</b></p></div>
+<!-- REPLY WHEEL OR UPRE SHOW OIBO - 30 SEC PORE -->
+<div class="replyTop" id="replyTop"><b id="replyTopName"></b><div id="replyTopTitle" style="color:#1E90FF;font-weight:bold;font-size:18px"></div><p id="replyTopText"></p><small>⏳ Upadhi Paouar 30 Sec Pore Reply Aise</small></div>
+<div class="wheelWrap"><div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:32px;z-index:2">⬇️</div><div id="wheel"><div id="wheelCenter">AUTO<br>🎡</div></div></div>
 <div class="fateNames" id="fateNames">Wheel o Ase: Loading...</div>
-<button id="fateSpinBtn" onclick="fateSpin()" style="background:#FF5A1F;margin-top:10px" disabled>🎡 WHEEL GHURAO! (Age Entry Lou)</button>
-<p style="font-size:12px;margin-top:6px">1 Min Por Por Notun Entry • 1 Jon 5 ta Wheel • Tar Pore Friend re Sujug Deo • Join Na Korleo Live Dekhte Parba</p>
-<div class="fateResult" id="fateResult"><h3 id="fateWinner"></h3><p>Kalponik Upadhi:</p><h2 id="fateTitle" style="color:#1E90FF"></h2><p id="fateAIReply" style="background:#FFF0E6;padding:10px;border-radius:10px;margin:10px 0"></p>
-<div id="fateUserBox"><b>Tomar Moner Kotha Lekho:</b><textarea id="fateFeel" rows="3" placeholder="Mon khuliya lekho..."></textarea><button onclick="fateShare()" style="background:#2ECC71">❤️ Share Koro</button></div>
-<div id="fateAIBox" style="display:none"><p><b>Se Bolche:</b></p><p id="fateAIAnswer"></p><button onclick="fateShareAI()" style="background:#8E44AD">Tar Kotha Wall o Deo</button></div></div>
+<p style="font-size:12px;margin-top:6px;text-align:center">⚡ Wheel Auto Ghurbo - Keu Chap Dito Nay • Entry Korle Tar Nam Thakbo • Na Korle Khali Dekhbo</p>
+<div class="fateResult" id="fateResult"><h3 id="fateWinner"></h3><p>Kalponik Upadhi:</p><h2 id="fateTitle" style="color:#1E90FF"></h2><p id="fateWait" style="font-size:13px;color:#888">⏳ Reply Aitase... 30 Sec Pore Wheel or Upre Dekhba...</p><div id="fateUserBox"><b>Tomar Moner Kotha Lekho - Upadhi Onujayi:</b><textarea id="fateFeel" rows="3" placeholder="Mon khuliya lekho..."></textarea><button onclick="fateShare()" style="background:#2ECC71">❤️ Share Koro</button></div></div>
 <h3 style="margin-top:14px">❤️ Moner Kotha Wall - LIVE - Sobai Dekhbo</h3><div id="fateWall"></div>
 </div>
 
@@ -89,7 +89,23 @@ document.getElementById('onlineStatus').innerText = "✅ Connected to Firebase -
 let xp=0;
 function show(id){ document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); }
 function addXP(n){ xp+=n; document.getElementById('myXP').innerText=xp; }
-db.ref('online').on('value', s=>{ document.getElementById('liveCount').innerText = s.val()||1; });
+// *** ONLINE USER - HOME PAGE - TUMAR NIYOM ***
+// 1 jon dukle 1 dekhabe, 2 jon dukle 28, 3 jon dukle 35, 4 jon dukle 45 - random - 20 or niche namto nay
+let realOnline = 1;
+let fakeOnlineBase = 0;
+function getDisplayOnline(real){
+  if(real<=1) return 1;
+  // 2 jon = ~28, 3 jon = ~35, 4 jon = ~45, er pore aro barbo, kintu 20 or niche nay
+  let base = 20 + (real*5) + Math.floor(Math.random()*6); // 2->30, 3->35, 4->40+ random
+  if(real===2) base = 26 + Math.floor(Math.random()*5); // 26-30
+  if(real===3) base = 33 + Math.floor(Math.random()*5); // 33-37
+  if(real===4) base = 43 + Math.floor(Math.random()*5); // 43-47
+  return base;
+}
+setInterval(()=>{ // 10 sec por por ektu change - jibonto lagbo
+  if(realOnline>1){ document.getElementById('liveCount').innerText = getDisplayOnline(realOnline); document.getElementById('fateLiveCount').innerText = getDisplayOnline(realOnline); }
+},10000);
+db.ref('online').on('value', s=>{ realOnline = s.val()||1; document.getElementById('liveCount').innerText = getDisplayOnline(realOnline); document.getElementById('fateLiveCount').innerText = getDisplayOnline(realOnline); });
 let chatRoomId="MC123";
 function chatJoin(){ chatRoomId=document.getElementById('chatRoom').value||"MC123"; document.getElementById('chatBox').innerHTML=""; db.ref('chat/'+chatRoomId).off(); db.ref('chat/'+chatRoomId).on('child_added', snap=>{ let d=snap.val(); document.getElementById('chatBox').innerHTML+='<div class="msg"><b>'+d.who+':</b> '+d.msg+'</div>'; }); alert('✅ Room '+chatRoomId+' e duksos!'); }
 function sendChat(){ let v=document.getElementById('chatInput').value; if(!v) return; db.ref('chat/'+chatRoomId).push({who:"Friend", msg:v}); document.getElementById('chatInput').value=''; }
@@ -105,135 +121,184 @@ document.getElementById('golpoText').addEventListener('input', function(){ let w
 function golpoPost(){ let t=document.getElementById('golpoTitle').value, txt=document.getElementById('golpoText').value; let w=txt.trim().split(/\s+/).filter(x=>x.length>0).length; if(w<10) return alert('10 word lagbo!'); db.ref('golpo').push({title:t, text:txt, words:w}); addXP(w); document.getElementById('golpoText').value=""; alert('✅ Live Post! +'+w+' XP!'); }
 db.ref('golpo').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>📖 "+d.title+"</b><br><small>"+d.words+" Word</small><p>"+d.text.substring(0,120)+"...</p>"; document.getElementById('golpoList').prepend(div); });
 
-// ===== RANDOM FATE ONLINE - 1 MIN ENTRY / 5 SPIN LIMIT / AI LUKANO =====
-// NAME 1000+ : Manus or Asol Nam
-const fateFirst = ["Fahim","Nadim","Rahim","Sadia","Mim","Tanvir","Arif","Jannat","Sabbir","Nusrat","Imran","Farhana","Rafi","Tanjim","Mehedi","Priya","Sakib","Lamiya","Hridoy","Anika","Kamal","Lima","Jubayer","Faria","Ashik","Sumaiya","Rakib","Tania","Nabil","Purnima","Sohan","Ritu","Bijoy","Mitu","Noyon","Rina","Salman","Tisha","Karim","Rahman","Hasan","Jahid","Rima","Shanto","Nila","Rony","Dipa","Farhan","Mahi","Sadia"];
-const fateLast = ["Ahmed","Khan","Hossain","Begum","Akter","Uddin","Chowdhury","Sultana","Rahman","Miah","Ali","Islam","Das","Paul","Sarkar","Talukdar","Choudhury","Haque","Mahmud","Karim"];
-function buildAllNames(){ let all=[]; fateFirst.forEach(f=>{ fateLast.forEach(l=>{ all.push(f+" "+l); }); }); return all; }
-let allHumanNames = buildAllNames(); // 1000+
-// AI ke lukano - AI ekta Manus or Nam loiya khelbo, keu bujhto nay je AI
-// Jemon AI or choddobeshi nam: "Rahim Ahmed" - dekhte manus or moto
-let aiDisguiseName = allHumanNames[Math.floor(Math.random()*allHumanNames.length)];
-// UPADHI 1000+ : Dev Das Style
+// ===== RANDOM FATE - AUTO WHEEL - 1 MIN POR POR =====
+// NAME - CHELE / MEYE ALADA - MEYE DER NAM O UDDIN / MIAH LAGTO NAY!
+// Chele: Ahmed, Khan, Uddin, Miah, Chowdhury
+// Meye: Akter, Begum, Sultana, Khatun, Jahan - Uddin kokhonoi nay!
+const boyFirst = ["Fahim","Nadim","Rahim","Tanvir","Arif","Sabbir","Imran","Rafi","Tanjim","Mehedi","Sakib","Hridoy","Kamal","Jubayer","Ashik","Rakib","Nabil","Sohan","Bijoy","Noyon","Salman","Karim","Rahman","Hasan","Jahid","Shanto","Rony","Farhan","Mahi","Tanvir"];
+const boyLast = ["Ahmed","Khan","Hossain","Uddin","Chowdhury","Rahman","Miah","Ali","Islam","Sarkar","Talukdar","Choudhury","Haque","Mahmud","Karim"];
+const girlFirst = ["Sadia","Mim","Jannat","Nusrat","Farhana","Priya","Lamiya","Anika","Lima","Faria","Sumaiya","Tania","Purnima","Ritu","Mitu","Rina","Tisha","Rima","Nila","Dipa","Ayesha","Fatima","Nusrat","Sadia","Mim"];
+const girlLast = ["Akter","Begum","Sultana","Khatun","Jahan","Akter","Begum","Sultana","Chowdhury","Rahman","Hossain","Khatun","Jahan","Akter","Sultana"];
+// AI or nam ar aito nay - khali manus or nam!
+function buildAllNames(){
+  let all=[];
+  boyFirst.forEach(f=>{ boyLast.forEach(l=>{ all.push(f+" "+l); }); });
+  girlFirst.forEach(f=>{ girlLast.forEach(l=>{ all.push(f+" "+l); }); });
+  return all; // 1000+ - Chele alada, Meye alada
+}
+let allHumanNames = buildAllNames();
 const titleBase = ["Dev Das","Beti Pagol","Prem Kumar","12 Batar","Chaka Khawa Raja","Ghum Pagla","Cha Premi","Fuchka Pagla","Biryani Babu","WiFi Chor","Prem er Professor","Muri Khawa Raja","Canteen er Don","Library er Bhut","Pukur Par er Hero","Exam er Don","Nokol King","Crush Pagla","Mon Vanga Raja","Beti Dekhle Pagol","Sele Pagol","Prem e Andha","Chithi Lekha Master","Phone er Golam","TikTok Pagla","Reels er Raja","Meme King","Hasir Raja","Kannar Rani","Ghum er Champion","Khawa Pagla","Fuchka Montri","Cha Dokaner MP","Load Shedding er Raja","Current Chara Raja","Borsha Pagla","Rod er Raja","Shit er Kapor","Sylhet er Batman","MC College er Don","Attendance Chor","Class Palano Raja","Sir er Priyo","Madam er Crush","Bondhur Bipod","Dustami King","Jhogra Rani","Rag er Raja","Ovijan Pagla","Sopno Dekha Raja","Doctor Hobo Pagla","Engineer Hobo Babu","Bidesh Jaoa Pagla","Biya Pagla","Bou Pagla","Jamai Babu","Shashuri Voy","Premik Pagla","Premika Pagol","Single Raja","Single Rani","Mingle Pagla","Breakup King","Patchup Rani","Block Khaoa Raja","Unblock Pagla","Seen Khaoa Raja","Reply Na Paoa Pagla","Online Thaka Bhut","Offline Raja","Game Pagla","Free Fire Don","PUBG Raja","Ludu King","Gafla Master","Golpo Lekha Pagla","Kobita Pagla","Gan Pagla","Nach Pagla","Style Pagla","Chul Pagla","Juta Pagla","Shari Pagla","Panjabi Babu","Borka Pagla","Chosma Babu","Lomba Chul Raja","Khato Raja","Mota Raja","Chikon Raja","Khana Pagla","Pani Pagla","Misti Pagla","Jhal Pagla","Tok Pagla","Chatpata Raja","Sylheti Fua","Sylheti Furi","Dhakaiya Babu","London Pagla"];
 const titlePre = ["Mohan","Choto","Boro","Misti","Dushtu","Sera","Pagla","Notun","Purono","Sylheti","MC","Canteen","Online","Digital","Super","Mega","Asol","Nokol","Junior","Senior"];
 const titleSuf = ["","(Pro Max)","(Gold)","(VIP)","(Legend)","(2026)","- The Great","- Official","- Junior","- Senior"];
 function getRandomTitle(){ let base=titleBase[Math.floor(Math.random()*titleBase.length)]; if(Math.random()>0.5) return base; return titlePre[Math.floor(Math.random()*titlePre.length)]+" "+base+" "+titleSuf[Math.floor(Math.random()*titleSuf.length)]; }
-// REPLY 1000+ : Upadhi onujayi - AI lukaiya "Ami ela..." khoibo, manus mone korbo manus
+
+// REPLY - SE NIJE KOIRA - "Ami" STYLE - Jemon Manus e Koy!
+function pick(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
 function getReplyForTitle(title, winner){
-  let t=title.toLowerCase(); let isDisguisedAI=(winner===aiDisguiseName);
-  let who = isDisguisedAI ? "Ami" : "Tumi";
-  if(t.includes("12 batar")) return isDisguisedAI ? "Ami ela 12 Batar oigesi! Ami to sobar loge prem kortam, ekhon dhora khaiya gelam! Amar mon ta ekhon fati jar, kita kortam kou?" : "Tumi 12 Batar oigeso! Sotti koira kou, koyjon or loge prem choler? Moner kotha khuliya kou, keu hasto nay!";
-  if(t.includes("dev das")) return isDisguisedAI ? "Ami ela Dev Das oigesi! Amar premika amare chariya gese gi, ekhon ami cha khaia mon vulaitam. Amar dukkho ta ke bujhbo?" : "Tumi Dev Das oigeso! Prem o chaka khaiso ni? Moner dukkho ta khuliya kou, sobai sunbo!";
-  if(t.includes("beti pagol")) return isDisguisedAI ? "Ami ela Beti Pagol oigesi! Beti dekhlei amar matha ghuray, kita kortam? Amar mon ta ekhon pagol oigese!" : "Tumi Beti Pagol oigeso! Sotti kou, kar lagi pagol oiso? Nam na koileo moner kotha kou!";
-  if(t.includes("prem kumar")) return isDisguisedAI ? "Ami ela Prem Kumar oigesi! Ami prem or professor, kintu amar nijor prem oi oilo na! Amar kosto ta ke bujhbo?" : "Tumi Prem Kumar oigeso! Prem o kita shikhla? Kar prem o porso? Moner kotha ta kou!";
-  if(t.includes("chaka khawa")) return isDisguisedAI ? "Ami ela Chaka Khawa Raja oigesi! Ami bar bar chaka khai, tobuo prem sari na. Amar kopal tai kharap!" : "Tumi Chaka Khawa Raja oigeso! Koybar chaka khaiso? Mon vangar golpo ta kou!";
-  if(t.includes("ghum")) return isDisguisedAI ? "Ami ela Ghum Pagla oigesi! Ami saradin ghumai, keu amare tulte pare na. Ghum oi amar prem!" : "Tumi Ghum Pagla oigeso! Ajke koto ghumaiso? Ghum thaki uthte mon chay ni?";
-  if(t.includes("cha")) return isDisguisedAI ? "Ami ela Cha Premi oigesi! Cha chara amar din chole na. Canteen o cha khaia amar mon valo oijay!" : "Tumi Cha Premi oigeso! Ajke koy cup cha khaiso?";
-  if(t.includes("fuchka")) return isDisguisedAI ? "Ami ela Fuchka Pagla oigesi! Fuchka dekhlei amar jiv o pani aijay. Ajke fuchka khaibay ni?" : "Tumi Fuchka Pagla oigeso! Fuchka koto plate khaiso?";
-  if(t.includes("biryani")) return isDisguisedAI ? "Ami ela Biryani Babu oigesi! Biryani chara ami bachtam nay. Amar mon ta biryani dekhlei khushi oijay!" : "Tumi Biryani Babu oigeso! Biryani kobe khaiso?";
-  if(t.includes("wifi")) return isDisguisedAI ? "Ami ela WiFi Chor oigesi! Ami sobar WiFi churaiya chalai. Password paile amar din vala jay!" : "Tumi WiFi Chor oigeso! Kar WiFi churaio? Password kita?";
-  if(t.includes("single")) return isDisguisedAI ? "Ami ela Single Raja oigesi! Ami ekla thaki, tobuo khushi thaki. Single life oi best!" : "Tumi Single Raja/Rani oigeso! Single thakiya kemon lage?";
-  if(t.includes("breakup")) return isDisguisedAI ? "Ami ela Breakup King oigesi! Amar breakup oise, mon ta vangse. Keu amare bujhlo na!" : "Tumi Breakup King oigeso! Breakup or dukkho ta kou, mon halka oibo!";
-  if(t.includes("block")) return isDisguisedAI ? "Ami ela Block Khaoa Raja oigesi! Amare block marse, ekhon ami kita kortam?" : "Tumi Block Khaoa Raja oigeso! Keda block marse?";
-  if(t.includes("seen")) return isDisguisedAI ? "Ami ela Seen Khaoa Raja oigesi! Msg seen koriya reply dey na, amar mon ta kharap!" : "Tumi Seen Khaoa Raja oigeso! Kar msg seen khaiso?";
-  const starts=["Tumi ajke kemon acho?","Ajker din ta kemon gelo?","Ei upadhi paiya kemon lagche?","Mon ta ajke kemon?","Sotti koira kou to,"]; const mids=["moner vitore ja jome ache ta boila felo.","tomar moner dukkho ta share koro.","tomar khushir kotha ta sobaire janau.","tomar sopner kotha ta ajke boila deu.","tomar gopon kotha ta ektu khuliya kou."]; const ends=["Sobai tomare sunbo.","Keu hasbo na, sobai bujhbo.","Ajke tumi e hero.","Mon halka oibo.","MC Universe tomare valobashe."]; const qs=["Ajke kita khaiso?","Ghum koto oise?","Prem o kita khobor?","Poralekha kemon choler?","Canteen o geslay ni?","Mon kharap ni?","Kita sopno dekhlay?","Kar kotha mone porer?"];
-  let baseReply=starts[Math.floor(Math.random()*starts.length)]+" "+mids[Math.floor(Math.random()*mids.length)]+" "+ends[Math.floor(Math.random()*ends.length)]+" "+qs[Math.floor(Math.random()*qs.length)];
-  if(isDisguisedAI) return "Ami ela "+title+" oigesi! "+baseReply+" Amar mon ta ekhon khuliya koitam chai, sobai sunbay ni?";
-  return baseReply;
+  let t = title.toLowerCase();
+  if(t.includes("prem kumar")) return pick([
+    "Ohh ami toh single! Prem Kumar koile kita oibo, ektai prem kodu nai!",
+    "Asolei ami premik purush! Khali prem kortam chai, kintu keu patta dey na bhai!",
+    "Na bhai, ektai prem kodu nai! Khali crush o dekhiya din jay, chekba kur!",
+    "Ami Prem Kumar, kintu asole ami ekhono single! Prem or boi pori, prem kori na!"
+  ]);
+  if(t.includes("12 batar")) return pick([
+    "Na bhai, 12 batar nay! Ektai prem kodu nai, khali manse vul bujhe!",
+    "Ami ela 12 Batar? Chekba kur, ami toh kar loge kotha o koi na!",
+    "Ohh ami toh single! 12 jon koi thaki ailo bhai, amar toh ekjon o nai!"
+  ]);
+  if(t.includes("dev das")) return pick([
+    "Ami ela Dev Das oigesi! Premika chariya gese, ekhon cha khaia din jay!",
+    "Ohh amar mon ta fati jar bhai! Tare vulte pari na, ki kortam?",
+    "Ami Dev Das, kintu asole ami premik purush, chaka khaia o tare vulte pari na!"
+  ]);
+  if(t.includes("beti pagol")) return pick([
+    "Na bhai, ami Beti Pagol nay! Khali ekjon re valo lage, tare koite pari na!",
+    "Ohh ami toh pagol oigesi! Beti dekhlei matha ghuray, kita kortam?",
+    "Chekba kur, ami Beti Pagol? Ami toh kar dike takai o na!"
+  ]);
+  if(t.includes("chaka khawa")) return pick([
+    "Ami Chaka Khawa Raja! Bar bar chaka khai, tobuo prem sari na bhai!",
+    "Ohh koto bar chaka khailam, hisab nai! Mon ta ekhon pathor oigese!"
+  ]);
+  if(t.includes("reels")) return pick([
+    "Ami Reels er Raja! Rat 3 ta porjonto Reels dekhi, ghum o ahe na bhai!",
+    "Ohh Reels dekhte dekhte din sesh! Poralekha sob gese bhai!",
+    "Ami Reels dekhi, karon mon kharap thakle Reels oi hasay!"
+  ]);
+  if(t.includes("jamai babu")) return pick([
+    "Ami Jamai Babu! Sosur bari gele sobai ador kore, moja oi alada!",
+    "Ohh jamai oiya kemon lage janoni? Sobai khawaiya mare bhai!"
+  ]);
+  if(t.includes("ghum")) return pick([
+    "Ami Ghum Pagla! Bichana charte mon chay na, ami ghumaiya oi thaktam chai!",
+    "Ohh ami toh ghumaiya sesh! Class o ghum ahe bhai, kita kortam?"
+  ]);
+  if(t.includes("cha")) return pick([
+    "Ami Cha Premi! Cha chara amar din chole na, cha oi amar prem!",
+    "Ohh ek cup cha na khaile matha dore bhai! Cha khailei mon valo!"
+  ]);
+  if(t.includes("fuchka")) return pick([
+    "Ami Fuchka Pagla! Fuchka dekhlei jiv o pani ahe, tok khaia pet betha oy tobuo khai!",
+    "Ohh fuchka chara ami bachtam nay! Kar loge khaile moja lage janoni?"
+  ]);
+  if(t.includes("biryani")) return pick([
+    "Ami Biryani Babu! Biryani dekhlei mon khushi oijay, diet sob vuliya jai!",
+    "Ohh biryani paile ami ar kichu chai na! Biryani oi amar jibon!"
+  ]);
+  if(t.includes("single")) return pick([
+    "Ohh ami toh single! Single thakiya o khushi, keu jalay na!",
+    "Na bhai, ami single! Prem kodu nai, ekla oi vala asi!",
+    "Ami Single Raja! Ekla thaki, tobuo moja kori!"
+  ]);
+  if(t.includes("breakup")) return pick([
+    "Ami Breakup King! Mon vangse, tobuo hasiya thaki bhai, vitore fati jar!",
+    "Ohh breakup or dukkho ke bujhbo? Rat o ghum ahe na!"
+  ]);
+  if(t.includes("block")) return pick([
+    "Ami Block Khaoa Raja! Block khaia mon ta fati gese, msg diteo pari na!",
+    "Ohh keda block marlo bhai? Ami toh kichu kodu o nai!"
+  ]);
+  if(t.includes("seen")) return pick([
+    "Ami Seen Khaoa Raja! Msg seen koriya reply dey na, mon ta kharap oy bhai!",
+    "Ohh seen khaia kemon lage janoni? Buk ta fati jay!"
+  ]);
+  if(t.includes("crush")) return pick([
+    "Ami Crush Pagla! Crush re dekhlei buk dhorfor kore, kotha koite pari na!",
+    "Ohh crush ta re dekhle ami pagol oijai! Tare koite pari na bhai!"
+  ]);
+  if(t.includes("game")) return pick([
+    "Ami Game Pagla! Game khelte khelte rat sesh, tobuo mon vore na!",
+    "Ohh game o harle matha gorom oijay! Abar khelte mon chay!"
+  ]);
+  if(t.includes("canteen")) return pick([
+    "Ami Canteen er Don! Canteen o gelei sobai chino, cha-singara chara din chole na!",
+    "Ohh canteen or cha chara ami bachtam nay bhai!"
+  ]);
+  // Fallback - tao "Ami" koira, upadhi dhoriya
+  return pick([
+    "Ohh ami toh "+title+" oigesi! Eta huniya ami nijeo hasiya dilam!",
+    "Na bhai, ami "+title+"? Eta ekdom milse amar loge!",
+    "Ami "+title+" oigesi! Ebar moner kotha hunba ni? Amar mon o onk kotha jome ase!",
+    "Chekba kur, ami "+title+"! Eta toh ami oi, ar keu nay!"
+  ]);
 }
 
-// ONLINE STATE
-let myFateName=""; let mySpinCount=0; let fatePool=[]; let fateWinner=""; let fateIsDisguisedAI=false; let fateCurrentTitle=""; let fateCurrentReply="";
-let fateOnlinePool=[]; // Firebase thaki aibo
-let entryOpen=true; let entryTimer=60;
-
-// 1 Min Por Por Entry - Timer
-setInterval(()=>{
-  entryTimer--;
-  if(entryTimer<=0){ entryTimer=60; entryOpen=true; // Notun Round - Sobar spin reset? Na, khali notun entry khulbo
-    document.getElementById('fateEntryStatus').innerText="✅ Notun Entry Khulche! Nam Lekho!";
-    document.getElementById('fateJoinBtn').disabled=false;
-    // Notun round o AI or choddobeshi nam change
-    aiDisguiseName = allHumanNames[Math.floor(Math.random()*allHumanNames.length)];
-  }
-  document.getElementById('fateTimer').innerText=entryTimer;
-  if(!entryOpen) document.getElementById('fateEntryStatus').innerText="⏳ Entry Bondho - "+entryTimer+" sec pore khulbo - Ekhon Khali Dekho!";
-},1000);
-
+let myFateName=""; let fatePool=[]; let fateWinner=""; let fateCurrentTitle=""; let fateCurrentReply="";
+let fateOnlinePool=[]; let autoTimer=60; let wheelBusy=false;
 function fateJoin(){
-  if(!entryOpen) return alert('Entry bondho! '+entryTimer+' sec pore abar khulbo!');
   let v=document.getElementById('fateNameInput').value.trim();
   if(!v) return alert('Nam lekho age!');
   if(v.toLowerCase()==="ai") return alert('AI nam diya dukha jaibo na!');
-  myFateName=v; mySpinCount=0;
-  document.getElementById('myFateName').innerText=v;
-  document.getElementById('spinLeft').innerText="5/5";
-  document.getElementById('fateSpinBtn').disabled=false;
-  // Firebase o entry - sobai dekhbo ke dukse
+  myFateName=v;
+  document.getElementById('myFateName').innerText=v+" ✅ Entry Oise! Porer Auto Wheel o Tomar Nam Thakbo!";
   db.ref('fate_players/'+v.replace(/[^a-zA-Z0-9]/g,'_')).set({name:v, joinedAt: Date.now()});
-  // Entry 10 sec pore bondho - jate sobai ekloge khelte pare
-  entryOpen=false;
-  alert('✅ '+v+' Entry Oise! Ebar Wheel Ghurao! 5 ta Wheel Marte Parba!');
+  alert('✅ '+v+' Entry Oise! Wheel nije nije ghurbo, tomar nam thakbo!');
 }
 function buildFatePool(){
-  // Online pool: jara join korse + AI choddobeshi + baki random manus
   let pool=[...fateOnlinePool];
   if(myFateName && !pool.includes(myFateName)) pool.push(myFateName);
-  // AI choddobeshi - manus or nam loiya - keu bujhto nay
-  if(!pool.includes(aiDisguiseName)) pool.push(aiDisguiseName);
+  // AI nai - khali manus or nam diya 10 ta puron
   while(pool.length<10){ let r=allHumanNames[Math.floor(Math.random()*allHumanNames.length)]; if(!pool.includes(r)) pool.push(r); }
   fatePool=pool.slice(0,10).sort(()=>0.5-Math.random());
   document.getElementById('fateNames').innerHTML="Wheel o Ase ("+fatePool.length+" jon): <b>"+fatePool.join(" | ")+"</b>";
 }
-// Firebase: Live players
-db.ref('fate_players').on('value', s=>{
-  let d=s.val()||{}; fateOnlinePool=Object.values(d).map(x=>x.name);
-  document.getElementById('fateLiveCount').innerText=fateOnlinePool.length+1;
-  buildFatePool();
-});
+db.ref('fate_players').on('value', s=>{ let d=s.val()||{}; fateOnlinePool=Object.values(d).map(x=>x.name); buildFatePool(); });
 buildFatePool();
 
-function fateSpin(){
-  if(!myFateName) return alert('Age Entry Lou! Nam lekho!');
-  if(mySpinCount>=5){
-    alert('🙏 Aponar Friend re Sujug Din! Tumi 5 ta Wheel Marso! 1 Min Pore Abar Join Hon!');
-    document.getElementById('fateSpinBtn').disabled=true;
-    myFateName=""; mySpinCount=0;
-    document.getElementById('myFateName').innerText="Join Korso Na - Khali Dekhtaso 👀";
-    document.getElementById('spinLeft').innerText="0/5";
-    return;
-  }
-  mySpinCount++; document.getElementById('spinLeft').innerText=(5-mySpinCount)+"/5";
+// *** AUTO WHEEL - PROTTEK 1 MIN POR POR NIJE NIJE GHURBO - 12:02, 12:03... ***
+function autoWheel(){
+  if(wheelBusy) return; wheelBusy=true;
   buildFatePool();
+  document.getElementById('replyTop').style.display='none';
+  document.getElementById('fateResult').style.display='none';
   let deg=360*5+Math.floor(Math.random()*360);
   document.getElementById('wheel').style.transform=`rotate(${deg}deg)`;
-  document.getElementById('fateResult').style.display='none';
-  // Spin ta Firebase o pathao - sob phone o ekloge dekhbo
-  db.ref('fate_last_spin').set({by: myFateName, at: Date.now()});
+  document.getElementById('fateEntryStatus').innerText="🎡 Wheel Ghurser...!";
   setTimeout(()=>{
     let idx=Math.floor(Math.random()*fatePool.length);
-    fateWinner=fatePool[idx]; fateIsDisguisedAI=(fateWinner===aiDisguiseName);
-    fateCurrentTitle=getRandomTitle(); fateCurrentReply=getReplyForTitle(fateCurrentTitle, fateWinner);
-    // Result Firebase o - sobai dekhbo, join na korleo
-    db.ref('fate').push({who: fateWinner, title: fateCurrentTitle, text: fateCurrentReply, auto: true});
+    fateWinner=fatePool[idx]; fateCurrentTitle=getRandomTitle(); fateCurrentReply=getReplyForTitle(fateCurrentTitle, fateWinner);
     document.getElementById('fateResult').style.display='block';
     document.getElementById('fateWinner').innerText="🎉 "+fateWinner+" !";
     document.getElementById('fateTitle').innerText=fateCurrentTitle;
-    document.getElementById('fateAIReply').innerText=fateCurrentReply;
-    // Jodi choddobeshi AI jite - AI nijei "Ami ela..." reply dibo, keu bujhto nay AI
-    // Jodi asol user jite - user nije likhbo
-    if(fateIsDisguisedAI){ document.getElementById('fateUserBox').style.display='none'; document.getElementById('fateAIBox').style.display='block'; document.getElementById('fateAIAnswer').innerText=fateCurrentReply; }
-    else if(fateWinner===myFateName){ document.getElementById('fateUserBox').style.display='block'; document.getElementById('fateAIBox').style.display='none'; }
-    else { document.getElementById('fateUserBox').style.display='none'; document.getElementById('fateAIBox').style.display='none'; document.getElementById('fateAIReply').innerText += " | (Se tar moner kotha likhbo...)"; }
-    if(mySpinCount>=5){ setTimeout(()=>{ alert('🙏 Aponar Friend re Sujug Din! 5 ta Wheel Ses! 1 Min Pore Abar Join Hon!'); },500); }
+    document.getElementById('fateWait').innerText="⏳ Reply Aitase... 30 Sec Pore Wheel or Upre Dekhba...";
+    // Jodi amar nam uthe - ami likhtam parmu, naile khali dekhmu
+    if(fateWinner===myFateName){ document.getElementById('fateUserBox').style.display='block'; }
+    else { document.getElementById('fateUserBox').style.display='none'; }
+    // *** UPADHI PAOUAR 30 SEC PORE REPLY - WHEEL OR UPRE SHOW ***
+    setTimeout(()=>{
+      document.getElementById('replyTop').style.display='block';
+      document.getElementById('replyTopName').innerText="💬 "+fateWinner+" Bolche:";
+      document.getElementById('replyTopTitle').innerText=fateCurrentTitle;
+      document.getElementById('replyTopText').innerText=fateCurrentReply;
+      document.getElementById('fateWait').innerText="✅ Reply Aise - Upre Dekho!";
+      // Wall o auto joma - sobai dekhbo
+      db.ref('fate').push({who: fateWinner, title: fateCurrentTitle, text: fateCurrentReply});
+      wheelBusy=false;
+    },30000); // 30 sec
     window.scrollTo(0,document.getElementById('fate').offsetTop);
   },4100);
 }
-// Spectator: Onno jon spin marle - sobai dekhbo
-db.ref('fate_last_spin').on('value', s=>{ let d=s.val(); if(d && d.by!==myFateName){ /* live dekhbo */ } });
+// 1 Min Timer - Auto Wheel
+setInterval(()=>{
+  autoTimer--;
+  document.getElementById('fateTimer').innerText=autoTimer;
+  if(autoTimer<=0){ autoTimer=60; autoWheel(); }
+},1000);
+// Prothom bar 10 sec porei ekta auto wheel - jate user wait kora na lage
+setTimeout(autoWheel, 10000);
+
 function fateShare(){ let t=document.getElementById('fateFeel').value; if(!t) return alert('Moner kotha lekho age!'); db.ref('fate').push({who:fateWinner,title:fateCurrentTitle,text:t}); document.getElementById('fateFeel').value=''; addXP(20); alert('✅ Share Oise! +20 XP - Sobai Dekhbo!'); }
-function fateShareAI(){ db.ref('fate').push({who:fateWinner,title:fateCurrentTitle,text:fateCurrentReply}); alert('✅ Tar Kotha Wall o Gese!'); }
 db.ref('fate').on('child_added', s=>{ let d=s.val(); let div=document.createElement('div'); div.className='post'; div.innerHTML="<b>🎡 "+d.who+" • "+d.title+"</b><p>"+d.text+"</p>"; document.getElementById('fateWall').prepend(div); });
 
 function postDeyal(){ let t=document.getElementById('deyalText').value, m=document.getElementById('deyalMood').value; if(!t) return alert('Likho!'); db.ref('deyal').push({mood:m, text:t}); document.getElementById('deyalText').value=''; }
