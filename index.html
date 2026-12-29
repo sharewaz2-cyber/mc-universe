@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MC UNIVERSE - Murarichand College Sylhet</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+  body { background:#FFF8EE; padding-bottom:90px; }
+  .top {
+    background: linear-gradient(90deg,#FF5A1F,#FFB800);
+    padding: 18px 14px; text-align:center; color:#fff;
+  }
+  .top h1 { font-size:30px; }
+  .top p { font-size:12px; }
+  .hero { margin:12px; border-radius:20px; overflow:hidden; box-shadow:0 8px 20px #0002; background:#ddd; }
+  .hero img { width:100%; height:240px; object-fit:cover; display:block; }
+  .hero .cap { background:#1A1A1A; color:#fff; padding:12px; }
+  .hero .cap h2 { font-size:20px; }
+  .hero .cap p { font-size:12px; opacity:.8; }
+  .live { background:#fff; margin:0 12px; border-radius:16px; padding:14px; display:flex; justify-content:space-between; text-align:center; box-shadow:0 4px 12px #0001; }
+  .live b { font-size:18px; color:#FF5A1F; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; padding:12px; }
+  .card { background:#fff; border-radius:18px; padding:16px; box-shadow:0 4px 12px #0001; cursor:pointer; }
+  .card .ico { font-size:34px; }
+  .card h3 { font-size:16px; margin:6px 0 3px; }
+  .card p { font-size:12px; color:#777; }
+  .pill { display:inline-block; background:#FFE9D6; color:#D35400; padding:4px 10px; border-radius:20px; font-size:11px; font-weight:bold; margin-top:8px; }
+  .box { background:#fff; margin:12px; border-radius:18px; padding:16px; box-shadow:0 4px 12px #0001; }
+  .box h2 { font-size:18px; margin-bottom:8px; }
+  .box p { font-size:13px; line-height:20px; }
+  .gal { padding:0 12px; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .gal figure { border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 4px 10px #0001; }
+  .gal img { width:100%; height:115px; object-fit:cover; display:block; }
+  .gal figcaption { padding:8px; font-size:12px; font-weight:bold; }
+  .sec { display:none; padding:14px; }
+  .sec.active { display:block; }
+  input, textarea, select {
+    width:100%; padding:12px; margin:8px 0;
+    border:1px solid #eee; border-radius:12px; background:#fff;
+  }
+  button {
+    background:#FF5A1F; color:#fff; border:0; padding:14px;
+    border-radius:13px; width:100%; font-weight:bold; font-size:15px; cursor:pointer;
+  }
+  nav {
+    position:fixed; bottom:0; left:0; right:0; background:#fff;
+    display:flex; justify-content:space-around; padding:10px 0;
+    border-top:1px solid #eee; z-index:99;
+  }
+  nav div { text-align:center; font-size:11px; cursor:pointer; }
+  nav div b { font-size:22px; display:block; }
+  .chat { background:#fff; border-radius:14px; padding:12px; height:260px; overflow:auto; }
+  .msg { background:#FFF0E6; padding:9px; border-radius:12px; margin:6px 0; font-size:14px; }
+  .row { display:flex; justify-content:space-between; padding:11px; border-bottom:1px solid #eee; background:#fff; }
+  .game {
+    background:linear-gradient(135deg,#1A1A2E,#16213E); color:#fff;
+    margin:12px; border-radius:18px; padding:16px;
+  }
+  .xpbar { background:#333; height:16px; border-radius:20px; overflow:hidden; }
+  .xpfill { background:linear-gradient(90deg,#FFD700,#FF5A1F); width:65%; height:100%; }
+  .potano {
+    background:linear-gradient(135deg,#FF6B9D,#FFA07A); color:#fff;
+    margin:12px; border-radius:18px; padding:16px; text-align:center;
+  }
+  .potanoMsg { background:#fff; color:#333; padding:14px; border-radius:12px; margin:12px 0; font-size:15px; font-weight:bold; }
+  .deyalPost { background:#fff; padding:12px; border-radius:14px; margin-bottom:10px; box-shadow:0 2px 8px #0001; }
+  .likeBtn { padding:6px; margin-top:8px; background:#FFE6E6; color:#E74C3C; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>MC UNIVERSE</h1>
+  <p>Murarichand College • Sylhet • One Campus. Infinite Universe.</p>
+</div>
+
+<div id="home" class="sec active">
+  <div class="hero">
+    <img src="main-gate.jpg" alt="MC College Main Gate">
+    <div class="cap">
+      <h2>Welcome to MC College! 🎓</h2>
+      <p>Main Gate • Est. 1892 • Sylhet</p>
+    </div>
+  </div>
+
+  <div class="live">
+    <div><b>🔴 2,847</b><br><small>Online Now</small></div>
+    <div><b>12,400+</b><br><small>Total Visit</small></div>
+    <div><b>156</b><br><small>Treasure Found</small></div>
+  </div>
+
+  <div class="grid">
+    <div class="card" onclick="show('capsule')">
+      <div class="ico">📦</div><h3>Time Capsule</h3><p>2030 te khulbe!</p><span class="pill">Chithi Rakho →</span>
+    </div>
+    <div class="card" onclick="show('pakhi')">
+      <div class="ico">🐦</div><h3>Pakhi Khoja</h3><p>Random Stranger Chat</p><span class="pill">Find Stranger →</span>
+    </div>
+    <div class="card" onclick="show('dominator')">
+      <div class="ico">👑</div><h3>Campus Dominator</h3><p>Point • Duel • Rank</p><span class="pill">Leaderboard →</span>
+    </div>
+    <div class="card" onclick="show('treasure')">
+      <div class="ico">🗺️</div><h3>Hidden Treasure</h3><p>Ajker Clue!</p><span class="pill">Khujo →</span>
+    </div>
+    <div class="card" onclick="show('deyal')">
+      <div class="ico">🧱</div><h3>Moner Deyal</h3><p>Moner Kotha Likho</p><span class="pill">Deyal Dekho →</span>
+    </div>
+    <div class="card" onclick="show('blood')">
+      <div class="ico">🩸</div><h3>Blood Donor</h3><p>Jaan Bachao</p><span class="pill">Donor Dekho →</span>
+    </div>
+    <div class="card" onclick="show('lost')">
+      <div class="ico">📚</div><h3>Lost & Found</h3><p>ID • Boi • Tuition</p><span class="pill">Post Dekho →</span>
+    </div>
+    <div class="card" onclick="show('radio')">
+      <div class="ico">🎤</div><h3>MC Radio 88.7</h3><p>Confession Radio</p><span class="pill">Shuno →</span>
+    </div>
+    <div class="card" onclick="show('alumni')">
+      <div class="ico">🎓</div><h3>Alumni Wall</h3><p>Senior der Golpo</p><span class="pill">Dekho →</span>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>ℹ️ About - MC UNIVERSE kita?</h2>
+    <p>
+      <b>MC UNIVERSE</b> oilo Murarichand College Sylhet or student okol or nijor duniya.<br><br>
+      Ekhane tumi:<br>
+      📦 2030 or lagi chithi rakhbay<br>
+      🐦 Anonymous chat korbay<br>
+      👑 Game kheliya King oibay<br>
+      🗺️ Protidin Treasure khujbay<br>
+      🧱 Moner Deyal e moner kotha likhbay<br>
+      🩸 Blood diya jaan bachabay<br><br>
+      Eita student okol diya, student okol or lagi banano!
+    </p>
+  </div>
+
+  <h3 style="padding:4px 12px 8px">📸 Life at MC College</h3>
+  <div class="gal">
+    <figure><img src="pic1.jpg"><figcaption>🌿 Pukur Par</figcaption></figure>
+    <figure><img src="pic4.jpg"><figcaption>🏫 Old Building</figcaption></figure>
+    <figure><img src="pic5.jpg"><figcaption>🏛️ Pukur + Building</figcaption></figure>
+    <figure><img src="pic6.jpg"><figcaption>🚶 Choto Gate</figcaption></figure>
+  </div>
+
+  <div class="game">
+    <h2>🎮 MC CAMPUS DOMINATOR</h2>
+    <div style="display:flex;justify-content:space-between;margin:10px 0">
+      <span>👤 Tumi - Level 3 Pro</span><span>⭐ 850 XP</span>
+    </div>
+    <div class="xpbar"><div class="xpfill"></div></div>
+    <p style="font-size:12px;margin:6px 0">65% - Next Level: Legend (1000 XP)</p>
+    <p style="font-size:12px">🪙 Coin: 120 | ❤️ HP: 100/100 | 🔥 Streak: 5 Din</p>
+  </div>
+
+  <div class="potano">
+    <h2>💌 Meye Potanur Msg Generator</h2>
+    <p style="font-size:12px">Khali moja korar lagi! Somman diya kotha koio!</p>
+    <p id="potanoMsg" class="potanoMsg">Button maro, msg aibo!</p>
+    <button onclick="newPotano()" style="background:#fff;color:#FF6B9D">🎲 Notun Msg Dao</button>
+    <p style="font-size:11px;margin-top:8px">⚠️ Kharap msg pathaio na. Moja + Somman = Best!</p>
+  </div>
+
+  <div class="box">
+    <h2>❓ FAQ - Prosno Koro</h2>
+    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Eita ki asol MC College or?</b><br>A: Oy! MC student okol or lagi fan-made site.</div>
+    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Amar nam keu dekhbo ni?</b><br>A: Na! Pakhi Khoja + Moner Deyal e tumi 100% Anonymous.</div>
+    <div style="background:#FFF8EE;padding:10px;border-radius:12px;margin:8px 0"><b>Q: Point diya kita oibo?</b><br>A: Weekly Winner paibo Crown Badge + Canteen Coupon!</div>
+    <textarea placeholder="Tumar prosno ekhane Banglay likho..."></textarea>
+    <button onclick="alert('✅ Tumar prosno post hoise!')">Prosno Post Koro</button>
+  </div>
+</div>
+
+<div id="capsule" class="sec">
+  <h2>📦 Time Capsule - 2030</h2>
+  <p>Banglay chithi likho, 2030 te khulbe!</p>
+  <textarea rows="5" placeholder="2030 er ami ke... Amar sopno..."></textarea>
+  <input placeholder="Tumar Nickname (Secret thakbe)">
+  <button onclick="alert('✅ Capsule e rakha hoise! 2030 te khulbe!')">🔒 Capsule e Rakho</button>
+</div>
+
+<div id="pakhi" class="sec">
+  <h2>🐦 Pakhi Khoja</h2>
+  <div class="chat" id="chatBox"><div class="msg"><b>System:</b> Find a Stranger maro!</div></div>
+  <input id="chatInput" placeholder="Kotha likho...">
+  <button style="background:#2ECC71" onclick="sendChat()">Send 💬</button><br><br>
+  <button style="background:#8E44AD" onclick="nextPakhi()">⏭️ Next Person</button>
+</div>
+
+<div id="dominator" class="sec">
+  <h2>👑 Campus Dominator - Game</h2>
+  <div class="row"><span>🥇 Campus King</span><b>2450 XP</b></div>
+  <div class="row"><span>🥈 Campus Legend</span><b>2100 XP</b></div>
+  <div class="row"><span>🥉 Campus Master</span><b>1850 XP</b></div>
+  <div class="row"><span>4. Tumi</span><b><span id="myXP">0</span> XP</b></div><br>
+  <button onclick="addXP(10)">🧩 Dhadha +10 XP</button><br><br>
+  <button style="background:#8E44AD" onclick="addXP(20)">😂 Meme Battle +20 XP</button><br><br>
+  <button style="background:#3498DB" onclick="addXP(15)">⚔️ Duel +15 XP</button><br><br>
+  <button style="background:#2ECC71" onclick="addXP(30)">❤️ Valo Kaj +30 XP</button>
+  <p style="margin-top:10px">Level: <b id="myLevel">Level 1 - Newbie</b></p>
+</div>
+
+<div id="treasure" class="sec">
+  <h2>🗺️ Hidden Treasure</h2>
+  <div style="background:#fff;padding:14px;border-radius:14px">🔐 <b>Clue:</b> MC College er emon jayga, jekhane boi er sathe kate onekta somoy.</div>
+  <select id="treAns">
+    <option value="">Uttor Bacho...</option>
+    <option>Library</option><option>Canteen</option><option>Main Gate</option><option>Pukur Par</option>
+  </select>
+  <button onclick="checkTreasure()">🔓 Unlock Koro</button>
+  <p id="treMsg"></p>
+  <img src="pic2.jpg" style="width:100%;border-radius:14px;margin-top:10px">
+</div>
+
+<div id="deyal" class="sec">
+  <h2>🧱 Moner Deyal</h2>
+  <p style="font-size:13px;color:#666">Tumar moner kotha ekhane likho. Sobai dekhbo, kintu ke likse keu janbo na!</p>
+  <textarea id="deyalText" rows="3" placeholder="Moner kotha Banglay likho..."></textarea>
+  <select id="deyalMood">
+    <option>😊 Khushi</option><option>😢 Mon Kharap</option><option>😍 Crush</option><option>😡 Rag</option><option>😴 Tension</option><option>🤲 Dua Chai</option>
+  </select>
+  <button onclick="postDeyal()">🧱 Deyal e Lagao</button>
+  <h3 style="margin:16px 0 8px">📜 Sobar Moner Kotha:</h3>
+  <div id="deyalList">
+    <div class="deyalPost"><b>😍 Crush • Anonymous</b><br><p style="margin:6px 0">Library te ekjon ke protidin dekhi, kotha koite sahos hoy na...</p><small>❤️ <span>24</span> • 💬 5 • 2 ghonta age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
+    <div class="deyalPost"><b>😢 Mon Kharap • Anonymous</b><br><p style="margin:6px 0">Exam er tension e ghum aito na. Keu ki amar moto aso?</p><small>❤️ <span>38</span> • 💬 12 • 5 ghonta age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
+    <div class="deyalPost"><b>🤲 Dua Chai • Anonymous</b><br><p style="margin:6px 0">Amar Ammur osukh, sobai dua korio please.</p><small>❤️ <span>156</span> • 💬 30 • 1 din age</small><br><button class="likeBtn" onclick="likeDeyal(this)">❤️ Valo Lagse</button></div>
+  </div>
+</div>
+
+<div id="blood" class="sec">
+  <h2>🩸 Blood Donor</h2>
+  <div style="background:#FFE6E6;padding:12px;border-radius:12px"><b>🆘 Urgent: O+ Blood Lage!</b><br><small>Osmani Hospital • MC Student</small></div>
+  <br><input placeholder="Blood Group - A+ / B+ / O+">
+  <button style="background:#E74C3C" onclick="alert('Donor hisebe save hoise!')">❤️ Ami Donor</button>
+</div>
+
+<div id="lost" class="sec">
+  <h2>📚 Lost & Found</h2>
+  <div style="background:#fff;padding:12px;border-radius:12px">🔍 <b>Harano:</b> Amar ID Card harai gese Main Gate e.</div>
+  <br><textarea placeholder="Tumar post likho..."></textarea>
+  <button>Post Dao</button>
+</div>
+
+<div id="radio" class="sec">
+  <h2>🎤 MC Radio 88.7 FM</h2>
+  <div style="background:#2C3E50;color:#fff;padding:16px;border-radius:14px;text-align:center"><p>🔴 LIVE</p><h3>Ajker Confession</h3><p style="font-size:13px;margin-top:6px">"Library te ekjon ke dekhe din valo hoye jay..." - Anonymous</p></div>
+  <br><textarea placeholder="Tumar Secret Confession..."></textarea>
+  <button style="background:#8E44AD">📻 Radio te Pathao</button>
+</div>
+
+<div id="alumni" class="sec">
+  <h2>🎓 Alumni Wall</h2>
+  <div style="background:#fff;padding:12px;border-radius:12px">👨‍⚕️ <b>Dr. Rahim (2015)</b><br><small>MC theke ekhon Osmani te Doctor.</small></div><br>
+  <div style="background:#fff;padding:12px;border-radius:12px">👩‍💻 <b>Fatema (2018)</b><br><small>MC theke ekhon Software Engineer.</small></div>
+</div>
+
+<nav>
+  <div onclick="show('home')"><b>🏠</b>Home</div>
+  <div onclick="show('capsule')"><b>📦</b>Capsule</div>
+  <div onclick="show('pakhi')"><b>🐦</b>Pakhi</div>
+  <div onclick="show('dominator')"><b>👑</b>Rank</div>
+  <div onclick="show('deyal')"><b>🧱</b>Deyal</div>
+</nav>
+
+<script>
+let xp = 0;
+function show(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+let birds = ['🟢 Green Parrot','🟡 Yellow Bulbul','🔵 Blue Pakhi'];
+let cur = birds[0];
+function nextPakhi(){
+  cur = birds[Math.floor(Math.random()*birds.length)];
+  document.getElementById('chatBox').innerHTML += '<div class="msg"><b>System:</b> Notun Pakhi - '+cur+'</div>';
+}
+function sendChat(){
+  let v = document.getElementById('chatInput').value;
+  if(!v) return;
+  document.getElementById('chatBox').innerHTML += '<div class="msg"><b>Tumi:</b> '+v+'</div>';
+  document.getElementById('chatInput').value='';
+  setTimeout(()=>{
+    document.getElementById('chatBox').innerHTML += '<div class="msg"><b>'+cur+':</b> Haha! Valo koiso! Kun department? 😄</div>';
+  },800);
+}
+function addXP(n){
+  xp += n;
+  document.getElementById('myXP').innerText = xp;
+  document.getElementById('myLevel').innerText =
+    xp<100 ? 'Level 1 - Newbie' :
+    xp<500 ? 'Level 2 - Regular' :
+    xp<1000 ? 'Level 3 - Pro' :
+    xp<2000 ? 'Level 4 - Legend' : 'Level 5 - Campus King 👑';
+  alert('+'+n+' XP!');
+}
+function checkTreasure(){
+  let a = document.getElementById('treAns').value;
+  document.getElementById('treMsg').innerHTML = a==='Library' ? '🎉 TREASURE UNLOCKED! +10 XP!' : '❌ Vul hoise! Abar try koro!';
+  if(a==='Library') addXP(10);
+}
+let msgs = [
+  "Tumi ki MC Library? Karon tumare dekhle amar mon porte bose! 📚😄",
+  "Tumi ki Canteen er cha? Karon tumare chara amar din chole na! ☕",
+  "Tumi ki Attendance? Karon tumare chara amar 75% hoy na! 😂",
+  "Tumi ki Exam er Question? Karon tumare bujhte amar rat jage! 😅",
+  "MC College er sobche sundor jayga - tumi jekhane darai thako! 🌸",
+  "Tumi ki WiFi? Karon tumar loge connect hoite mon chay! 📶😄"
+];
+function newPotano(){
+  document.getElementById('potanoMsg').innerText = msgs[Math.floor(Math.random()*msgs.length)];
+}
+function postDeyal(){
+  let t = document.getElementById('deyalText').value;
+  let m = document.getElementById('deyalMood').value;
+  if(!t){ alert('Age moner kotha likho!'); return; }
+  let div = document.createElement('div');
+  div.className = 'deyalPost';
+  div.innerHTML = "<b>"+m+" • Tumi (Anonymous)</b><br><p style='margin:6px 0'>"+t+"</p><small>❤️ <span>0</span> • Ekhon e</small><br><button class='likeBtn' onclick='likeDeyal(this)'>❤️ Valo Lagse</button>";
+  document.getElementById('deyalList').prepend(div);
+  document.getElementById('deyalText').value = '';
+  alert('✅ Tumar kotha Deyal e lagano hoise! Sobai dekhbo!');
+}
+function likeDeyal(btn){
+  let span = btn.parentElement.querySelector('span');
+  span.innerText = parseInt(span.innerText) + 1;
+  btn.innerText = '❤️ Valo Lagse ✅';
+}
+</script>
+</body>
+</html>
